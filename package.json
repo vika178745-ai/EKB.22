@@ -1,0 +1,8 @@
+{
+  "name": "ekbrp-forum-netlify-only",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {"build":"node -e \"console.log('EKB.RP static assets ready')\"", "dev":"netlify dev"},
+  "dependencies": {"@netlify/blobs":"^8.2.0", "bcryptjs":"^2.4.3", "jsonwebtoken":"^9.0.2"},
+  "devDependencies": {"netlify-cli":"^17.38.1"}
+}
